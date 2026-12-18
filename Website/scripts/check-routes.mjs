@@ -14,7 +14,6 @@ const landingSlugs = [
   "blog/index",
   "blog/research/index",
   "blog/meditations/index",
-  "blog/review/index",
   "gallery/index",
   "gallery/song/index",
 ]
@@ -121,7 +120,7 @@ for (const slug of ["gallery/song/index"]) {
   )
 }
 
-for (const section of ["research", "meditations", "review"]) {
+for (const section of ["research", "meditations"]) {
   const slug = `blog/${section}/index`
   const html = readPage(slug)
   const posts = Object.keys(index).filter(

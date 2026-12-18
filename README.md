@@ -12,8 +12,8 @@ Writing/
 Published/
   index.md        网站首页入口
   about.md        关于页面
-  blog/           research、meditations、review 的正式文章
-  gallery/        coffee、scenery、song 的正式页面及网页媒体
+  blog/           research、meditations 的正式文章
+  gallery/        scenery、song 的正式页面及网页媒体
   assets/         文章使用的图片和附件
 Website/
   quartz/         Quartz 框架、组件、样式、静态资源与测试

@@ -16,14 +16,6 @@ export const blogSections = {
     description: "一些抽象的胡思乱想",
     empty: "暂无已发布文章。",
   },
-  review: {
-    title: "Review",
-    label: "评论",
-    slug: "blog/review/index",
-    folder: "blog/review/",
-    description: "对他人作品的评述",
-    empty: "暂无已发布文章。",
-  },
 } as const
 
 export function isBlogIndex(slug?: string) {
