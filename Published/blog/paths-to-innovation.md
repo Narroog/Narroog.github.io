@@ -1,5 +1,5 @@
 ---
-aliases: ["02-Posts/创新的路径"]
+aliases: ["blog/research/paths-to-innovation", "02-Posts/创新的路径"]
 title: "创新的路径"
 description: 一篇讲述创新定义、路径的文章
 date: 2026-07-18

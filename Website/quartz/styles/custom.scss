@@ -134,8 +134,7 @@ body button {
 }
 
 body:is(
-    [data-slug^="blog/research/"]:not([data-slug="blog/research/index"]),
-    [data-slug^="blog/meditations/"]:not([data-slug="blog/meditations/index"]),
+    [data-slug^="blog/"]:not([data-slug="blog/index"]),
     [data-slug^="gallery/"]:not([data-slug="gallery/index"])
   )
   .page
@@ -145,8 +144,7 @@ body:is(
 }
 
 body:is(
-    [data-slug^="blog/research/"]:not([data-slug="blog/research/index"]),
-    [data-slug^="blog/meditations/"]:not([data-slug="blog/meditations/index"]),
+    [data-slug^="blog/"]:not([data-slug="blog/index"]),
     [data-slug^="gallery/"]:not([data-slug="gallery/index"])
   )
   article {
@@ -161,15 +159,13 @@ body:is(
 }
 
 body:is(
-    [data-slug^="blog/research/"]:not([data-slug="blog/research/index"]),
-    [data-slug^="blog/meditations/"]:not([data-slug="blog/meditations/index"]),
+    [data-slug^="blog/"]:not([data-slug="blog/index"]),
     [data-slug^="gallery/"]:not([data-slug="gallery/index"])
   )
   article
   p,
 body:is(
-    [data-slug^="blog/research/"]:not([data-slug="blog/research/index"]),
-    [data-slug^="blog/meditations/"]:not([data-slug="blog/meditations/index"]),
+    [data-slug^="blog/"]:not([data-slug="blog/index"]),
     [data-slug^="gallery/"]:not([data-slug="gallery/index"])
   )
   article
@@ -177,7 +173,7 @@ body:is(
   line-height: 1.78;
 }
 
-body[data-slug="blog/research/rf-pa-operation"] article {
+body[data-slug="blog/rf-pa-operation"] article {
   img {
     display: block;
     margin-inline: auto;
@@ -189,15 +185,13 @@ body[data-slug="blog/research/rf-pa-operation"] article {
 }
 
 body:is(
-    [data-slug^="blog/research/"]:not([data-slug="blog/research/index"]),
-    [data-slug^="blog/meditations/"]:not([data-slug="blog/meditations/index"]),
+    [data-slug^="blog/"]:not([data-slug="blog/index"]),
     [data-slug^="gallery/"]:not([data-slug="gallery/index"])
   )
   article
   h2,
 body:is(
-    [data-slug^="blog/research/"]:not([data-slug="blog/research/index"]),
-    [data-slug^="blog/meditations/"]:not([data-slug="blog/meditations/index"]),
+    [data-slug^="blog/"]:not([data-slug="blog/index"]),
     [data-slug^="gallery/"]:not([data-slug="gallery/index"])
   )
   article
@@ -207,15 +201,13 @@ body:is(
 }
 
 body:is(
-    [data-slug^="blog/research/"]:not([data-slug="blog/research/index"]),
-    [data-slug^="blog/meditations/"]:not([data-slug="blog/meditations/index"]),
+    [data-slug^="blog/"]:not([data-slug="blog/index"]),
     [data-slug^="gallery/"]:not([data-slug="gallery/index"])
   )
   article
   h3,
 body:is(
-    [data-slug^="blog/research/"]:not([data-slug="blog/research/index"]),
-    [data-slug^="blog/meditations/"]:not([data-slug="blog/meditations/index"]),
+    [data-slug^="blog/"]:not([data-slug="blog/index"]),
     [data-slug^="gallery/"]:not([data-slug="gallery/index"])
   )
   article
@@ -225,15 +217,13 @@ body:is(
 }
 
 body:is(
-    [data-slug^="blog/research/"]:not([data-slug="blog/research/index"]),
-    [data-slug^="blog/meditations/"]:not([data-slug="blog/meditations/index"]),
+    [data-slug^="blog/"]:not([data-slug="blog/index"]),
     [data-slug^="gallery/"]:not([data-slug="gallery/index"])
   )
   article
   h4,
 body:is(
-    [data-slug^="blog/research/"]:not([data-slug="blog/research/index"]),
-    [data-slug^="blog/meditations/"]:not([data-slug="blog/meditations/index"]),
+    [data-slug^="blog/"]:not([data-slug="blog/index"]),
     [data-slug^="gallery/"]:not([data-slug="gallery/index"])
   )
   article
@@ -243,15 +233,13 @@ body:is(
 }
 
 body:is(
-    [data-slug^="blog/research/"]:not([data-slug="blog/research/index"]),
-    [data-slug^="blog/meditations/"]:not([data-slug="blog/meditations/index"]),
+    [data-slug^="blog/"]:not([data-slug="blog/index"]),
     [data-slug^="gallery/"]:not([data-slug="gallery/index"])
   )
   article
   h5,
 body:is(
-    [data-slug^="blog/research/"]:not([data-slug="blog/research/index"]),
-    [data-slug^="blog/meditations/"]:not([data-slug="blog/meditations/index"]),
+    [data-slug^="blog/"]:not([data-slug="blog/index"]),
     [data-slug^="gallery/"]:not([data-slug="gallery/index"])
   )
   article
@@ -261,15 +249,13 @@ body:is(
 }
 
 body:is(
-    [data-slug^="blog/research/"]:not([data-slug="blog/research/index"]),
-    [data-slug^="blog/meditations/"]:not([data-slug="blog/meditations/index"]),
+    [data-slug^="blog/"]:not([data-slug="blog/index"]),
     [data-slug^="gallery/"]:not([data-slug="gallery/index"])
   )
   article
   h6,
 body:is(
-    [data-slug^="blog/research/"]:not([data-slug="blog/research/index"]),
-    [data-slug^="blog/meditations/"]:not([data-slug="blog/meditations/index"]),
+    [data-slug^="blog/"]:not([data-slug="blog/index"]),
     [data-slug^="gallery/"]:not([data-slug="gallery/index"])
   )
   article
@@ -279,8 +265,7 @@ body:is(
 }
 
 body:is(
-    [data-slug^="blog/research/"]:not([data-slug="blog/research/index"]),
-    [data-slug^="blog/meditations/"]:not([data-slug="blog/meditations/index"]),
+    [data-slug^="blog/"]:not([data-slug="blog/index"]),
     [data-slug^="gallery/"]:not([data-slug="gallery/index"])
   )
   .article-title {
@@ -304,8 +289,7 @@ body[data-slug="about"] article h3 > a[role="anchor"] {
 }
 
 body:is(
-    [data-slug^="blog/research/"]:not([data-slug="blog/research/index"]),
-    [data-slug^="blog/meditations/"]:not([data-slug="blog/meditations/index"]),
+    [data-slug^="blog/"]:not([data-slug="blog/index"]),
     [data-slug^="gallery/"]:not([data-slug="gallery/index"])
   )
   article
@@ -319,8 +303,7 @@ body:is(
 }
 
 body:is(
-    [data-slug^="blog/research/"]:not([data-slug="blog/research/index"]),
-    [data-slug^="blog/meditations/"]:not([data-slug="blog/meditations/index"]),
+    [data-slug^="blog/"]:not([data-slug="blog/index"]),
     [data-slug^="gallery/"]:not([data-slug="gallery/index"])
   )
   article
@@ -421,78 +404,9 @@ header {
   color: var(--dark);
 }
 
-.site-blog-dropdown {
-  position: relative;
-
-  > summary {
-    display: flex;
-    align-items: center;
-    gap: 0.35rem;
-    cursor: pointer;
-    list-style: none;
-
-    &::-webkit-details-marker {
-      display: none;
-    }
-  }
-
-  &[open] .site-dropdown-chevron {
-    transform: translateY(-1px) rotate(180deg);
-  }
-}
-
-.site-blog-nav {
-  display: flex;
-  align-items: center;
-  gap: 0.25rem;
-}
-
-.site-blog-dropdown > summary {
-  padding: 0.2rem;
-  border-radius: var(--button-radius);
-}
-
-.site-nav-link:focus-visible,
-.site-blog-dropdown > summary:focus-visible {
+.site-nav-link:focus-visible {
   outline: 2px solid var(--blog-accent);
   outline-offset: 4px;
-}
-
-.site-dropdown-chevron {
-  display: block;
-  flex-shrink: 0;
-  width: 1rem;
-  height: 1rem;
-  transform: translateY(-1px);
-}
-
-.site-blog-menu {
-  position: absolute;
-  top: calc(100% + 0.75rem);
-  right: 0;
-  z-index: 30;
-  min-width: 11rem;
-  padding: 0.5rem;
-  border: 1px solid var(--blog-border);
-  border-radius: 12px;
-  background: var(--blog-nav);
-  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.1);
-}
-
-.site-blog-link {
-  box-sizing: border-box;
-  min-height: 44px;
-  display: block;
-  padding: 0.7rem 0.85rem;
-  border-radius: var(--button-radius);
-  color: var(--darkgray);
-  font-weight: 600;
-
-  &:hover,
-  &.active {
-    background: var(--lightgray);
-    color: var(--dark);
-  }
 }
 
 .blog-hero {
@@ -524,146 +438,6 @@ body[data-slug^="gallery/"]:not([data-slug="gallery/index"]) .blog-hero h1 {
   color: var(--muted-foreground);
   font-size: 1.14rem;
   font-weight: 700;
-}
-
-.blog-section-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
-  gap: 2rem;
-  margin-bottom: 4rem;
-}
-
-.blog-overview-card {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
-  padding: clamp(1.5rem, 2.5vw, 2.5rem);
-  border: 1px solid var(--blog-border);
-  border-radius: 12px;
-  background: var(--blog-surface-solid);
-  box-shadow: 0 3px 12px var(--blog-shadow);
-
-  > h2 {
-    margin: 1rem 0 0;
-    color: var(--dark);
-    font-size: 2.125rem;
-    line-height: 1.25;
-  }
-}
-
-.blog-overview-label {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 0.5rem;
-  color: var(--darkgray);
-  font-size: 0.925rem;
-
-  > span:last-child {
-    color: var(--muted-foreground);
-  }
-}
-
-.blog-overview-description {
-  margin: 0.85rem 0 1.5rem;
-  color: var(--darkgray);
-  font-size: 1.025rem;
-  line-height: 1.7;
-}
-
-.blog-overview-preview {
-  margin-top: 2rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid var(--blog-border);
-
-  > h3 {
-    margin: 0 0 0.65rem;
-    color: var(--darkgray);
-    font-size: 1rem;
-    font-weight: 600;
-  }
-}
-
-.blog-preview-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-
-  > li + li {
-    border-top: 1px solid var(--blog-border);
-  }
-}
-
-a.blog-preview-link.internal {
-  display: block;
-  padding: 1.15rem 0;
-  background: none;
-  color: var(--dark);
-
-  h4 {
-    margin: 0;
-    font-size: 1.15rem;
-    line-height: 1.5;
-  }
-
-  p {
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 2;
-    overflow: hidden;
-    margin: 0.65rem 0;
-    color: var(--darkgray);
-    font-size: 0.95rem;
-    font-weight: 400;
-    line-height: 1.65;
-  }
-
-  time {
-    color: var(--muted-foreground);
-    font-size: 0.825rem;
-    font-weight: 400;
-  }
-
-  &:hover h4 {
-    text-decoration: underline;
-    text-underline-offset: 0.2rem;
-  }
-}
-
-.blog-overview-empty {
-  margin: 1rem 0;
-  color: var(--muted-foreground);
-  font-size: 1rem;
-}
-
-a.blog-section-button.internal {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 1rem;
-  margin-top: 0;
-  padding: 0.85rem 1.2rem;
-  border: 1px solid var(--coffee-dark);
-  border-radius: var(--button-radius);
-  background: var(--coffee-dark);
-  color: #fff;
-  font-size: 1rem;
-  font-weight: 600;
-  transition:
-    transform 0.12s ease,
-    background-color 0.15s ease;
-
-  &:hover {
-    background: var(--coffee-dark-hover);
-    border-color: var(--coffee-dark-hover);
-    color: #fff;
-  }
-}
-
-.blog-preview-link:focus-visible,
-.blog-section-button:focus-visible {
-  outline: 2px solid var(--blog-accent);
-  outline-offset: 4px;
 }
 
 .home-page {
@@ -1197,8 +971,7 @@ body[data-slug="about"] .giscus-frame {
 }
 
 body:is(
-    [data-slug^="blog/research/"]:not([data-slug="blog/research/index"]),
-    [data-slug^="blog/meditations/"]:not([data-slug="blog/meditations/index"]),
+    [data-slug^="blog/"]:not([data-slug="blog/index"]),
     [data-slug^="gallery/"]:not([data-slug="gallery/index"])
   )
   .page
@@ -1217,14 +990,12 @@ body:is(
 }
 
 body:is(
-    [data-slug^="blog/research/"]:not([data-slug="blog/research/index"]),
-    [data-slug^="blog/meditations/"]:not([data-slug="blog/meditations/index"]),
+    [data-slug^="blog/"]:not([data-slug="blog/index"]),
     [data-slug^="gallery/"]:not([data-slug="gallery/index"])
   )
   .giscus,
 body:is(
-    [data-slug^="blog/research/"]:not([data-slug="blog/research/index"]),
-    [data-slug^="blog/meditations/"]:not([data-slug="blog/meditations/index"]),
+    [data-slug^="blog/"]:not([data-slug="blog/index"]),
     [data-slug^="gallery/"]:not([data-slug="gallery/index"])
   )
   .giscus-frame {
@@ -1246,7 +1017,7 @@ footer {
 }
 
 // A short press response complements hover on both touch and pointer devices.
-:is(.home-button, .blog-section-button, .filter-button, .back-home-card, .song-toggle):active {
+:is(.home-button, .filter-button, .back-home-card, .song-toggle):active {
   transform: scale(0.98);
   filter: brightness(0.96);
 }
@@ -1255,8 +1026,7 @@ footer {
   transform: translateY(0);
 }
 
-.site-nav-link:active,
-.site-blog-link:active {
+.site-nav-link:active {
   color: var(--coffee-ink);
 }
 
@@ -1272,7 +1042,6 @@ footer {
 
   .home-button,
   .blog-card,
-  .blog-section-button,
   .filter-button,
   .back-home-card,
   .song-toggle,
@@ -1284,7 +1053,7 @@ footer {
   .blog-card:hover,
   .song-card:hover,
   .blog-card:active,
-  :is(.home-button, .blog-section-button, .filter-button, .back-home-card, .song-toggle):active {
+  :is(.home-button, .filter-button, .back-home-card, .song-toggle):active {
     transform: none;
   }
 }
@@ -1315,11 +1084,6 @@ footer {
     flex-direction: column;
     justify-content: center;
     gap: 0.55rem;
-  }
-
-  .site-blog-menu {
-    left: -3rem;
-    right: auto;
   }
 
   .page > #quartz-body .page-header > .popover-hint {
@@ -1355,8 +1119,7 @@ footer {
   }
 
   body:is(
-      [data-slug^="blog/research/"]:not([data-slug="blog/research/index"]),
-      [data-slug^="blog/meditations/"]:not([data-slug="blog/meditations/index"]),
+      [data-slug^="blog/"]:not([data-slug="blog/index"]),
       [data-slug^="gallery/"]:not([data-slug="gallery/index"])
     )
     article {
@@ -1369,8 +1132,7 @@ footer {
   }
 
   body:is(
-      [data-slug^="blog/research/"]:not([data-slug="blog/research/index"]),
-      [data-slug^="blog/meditations/"]:not([data-slug="blog/meditations/index"]),
+      [data-slug^="blog/"]:not([data-slug="blog/index"]),
       [data-slug^="gallery/"]:not([data-slug="gallery/index"])
     )
     .page

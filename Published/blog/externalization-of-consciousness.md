@@ -1,4 +1,5 @@
 ---
+aliases: ["blog/meditations/externalization-of-consciousness"]
 title: "意识的外化"
 description: 从意识的意向性与外化出发，思考人与AI的关系，以及如何通过表达认识自身。
 date: 2026-11-08

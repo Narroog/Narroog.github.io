@@ -1,5 +1,5 @@
 ---
-aliases: ["02-Posts/Agent协助写论文"]
+aliases: ["blog/research/agent-assisted-writing", "02-Posts/Agent协助写论文"]
 title: "Agent 协助写论文"
 description: 一套使用 Agent 协助写论文的工作流程
 date: 2026-08-07

@@ -1,5 +1,5 @@
 ---
-aliases: ["02-Posts/工程学科的知识结构"]
+aliases: ["blog/research/engineering-knowledge", "02-Posts/工程学科的知识结构"]
 title: "工程学科的知识结构"
 description: 一篇将工程学科的知识按结构分类的文章
 date: 2026-05-31

@@ -12,7 +12,7 @@ Writing/
 Published/
   index.md        网站首页入口
   about.md        关于页面
-  blog/           research、meditations 的正式文章
+  blog/           所有正式博客文章
   gallery/        scenery、song 的正式页面及网页媒体
   assets/         文章使用的图片和附件
 Website/
@@ -38,7 +38,7 @@ Website/
 4. 图片放在 `Published/assets/`；Gallery 的每个作品或相册使用独立文件夹，包含 `index.md` 和网页媒体。
 5. 构建并检查网址，通过后提交、推送到 `v4` 分支，由 GitHub Actions 部署。
 
-Published 内的路径直接对应网址，例如 `Published/blog/research/engineering-knowledge.md` 对应 `/blog/research/engineering-knowledge`。
+Published 内的路径直接对应网址，例如 `Published/blog/engineering-knowledge.md` 对应 `/blog/engineering-knowledge`。
 `index.md` 是目录入口，`aliases` 保留旧网址的跳转。`Published/` 自身不会出现在网址里。
 移到 Writing 的草稿与 Published 内已有同主题文章不会自动同步，整理时需明确要维护的版本。
 

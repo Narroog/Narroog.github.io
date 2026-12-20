@@ -1,5 +1,5 @@
 ---
-aliases: ["04-Meditations/创造的根本属性"]
+aliases: ["blog/meditations/nature-of-creation", "04-Meditations/创造的根本属性"]
 title: "创造的根本属性"
 description: 探讨一项“生成物”的创造性究竟来自什么
 date: 2026-10-02

@@ -10,13 +10,7 @@ const index = JSON.parse(fs.readFileSync(indexFile, "utf8"))
 const failures = []
 const origin = "https://routes.invalid"
 const legacy = /^(?:02-Posts|04-Meditations|05-Gallery|06-Review|98-Attachments)(?:\/|$)/
-const landingSlugs = [
-  "blog/index",
-  "blog/research/index",
-  "blog/meditations/index",
-  "gallery/index",
-  "gallery/song/index",
-]
+const landingSlugs = ["blog/index", "gallery/index", "gallery/song/index"]
 const report = (condition, message) => {
   if (!condition) failures.push(message)
 }
@@ -120,21 +114,23 @@ for (const slug of ["gallery/song/index"]) {
   )
 }
 
-for (const section of ["research", "meditations"]) {
-  const slug = `blog/${section}/index`
+{
+  const slug = "blog/index"
   const html = readPage(slug)
-  const posts = Object.keys(index).filter(
-    (key) => key.startsWith(`blog/${section}/`) && key !== slug,
+  const posts = Object.keys(index).filter((key) => key.startsWith("blog/") && key !== slug)
+  report(
+    posts.every((key) => /^blog\/[^/]+$/.test(key)),
+    "Blog posts must be directly under blog/",
   )
   report(
     (html.match(/class="blog-card"/g) ?? []).length === posts.length,
-    `Incorrect article count in ${section}`,
+    `Incorrect article count in Blog`,
   )
   for (const post of posts) {
     const backLink = /class="back-home-card internal" href="([^"]+)"/.exec(readPage(post))?.[1]
     report(
       !!backLink && resolveTarget(backLink, post).pathname === publicPath(slug),
-      `Article does not return to its section: ${post}`,
+      `Article does not return to Blog: ${post}`,
     )
   }
 }

@@ -1,5 +1,5 @@
 ---
-aliases: ["02-Posts/知识的内化"]
+aliases: ["blog/research/internalizing-knowledge", "02-Posts/知识的内化"]
 title: "知识的内化"
 description: 讲述知识的内化过程
 date: 2026-07-14

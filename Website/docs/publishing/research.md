@@ -1,6 +1,6 @@
 # Research 发布
 
-草稿保存在 `Writing/research/`，完成后移到 `Published/blog/research/`。
+草稿保存在 `Writing/research/`，完成后移到 `Published/blog/`。
 
 - 复制 `Writing/templates/Post Template.md` 可以创建新稿。
 - 使用 `draft: false`，补全标题、摘要、日期和标签。

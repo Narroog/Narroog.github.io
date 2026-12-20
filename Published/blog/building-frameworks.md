@@ -1,5 +1,5 @@
 ---
-aliases: ["02-Posts/搭架子"]
+aliases: ["blog/research/building-frameworks", "02-Posts/搭架子"]
 title: 搭架子
 description: 一种高效做出完整产品的方法
 date: 2026-09-29

@@ -35,6 +35,11 @@ export default ((opts: Options) => {
       return <></>
     }
 
+    // Keep discussions tied to the original pathname after flattening Blog.
+    const oldPath =
+      opts.options.mapping === "pathname"
+        ? fileData.aliases?.find((alias) => /^blog\/(research|meditations)\//.test(alias))
+        : undefined
     return (
       <div
         class={classNames(displayClass, "giscus")}
@@ -42,7 +47,8 @@ export default ((opts: Options) => {
         data-repo-id={opts.options.repoId}
         data-category={opts.options.category}
         data-category-id={opts.options.categoryId}
-        data-mapping={opts.options.mapping ?? "url"}
+        data-mapping={oldPath ? "specific" : (opts.options.mapping ?? "url")}
+        data-term={oldPath}
         data-strict={boolToStringBool(opts.options.strict ?? true)}
         data-reactions-enabled={boolToStringBool(opts.options.reactionsEnabled ?? true)}
         data-input-position={opts.options.inputPosition ?? "bottom"}

@@ -1,5 +1,5 @@
 ---
-aliases: ["02-Posts/Ai-for-Research"]
+aliases: ["blog/research/ai-for-research", "02-Posts/Ai-for-Research"]
 title: "AI for Research：一份方法综述"
 description: 一篇讨论如何在科学研究中使用 AI，并用 AI 加速科研流程的方法集
 date: 2026-05-24

@@ -6,87 +6,9 @@ import { getDate, formatDate } from "./Date"
 import { SongCards, songStyle, songScript } from "./Song"
 import { concatenateResources } from "../util/resources"
 import { getTagColor } from "../util/tagColor"
-import { toString } from "hast-util-to-string"
-import { blogSections } from "../util/siteRoutes"
 
 const BlogIndex: QuartzComponent = (props: QuartzComponentProps) => {
   const { allFiles, cfg, fileData, ctx } = props
-  const publishedPosts = (folder: string) =>
-    allFiles
-      .filter(
-        (page) =>
-          page.slug?.startsWith(folder) &&
-          !page.slug.endsWith("/README") &&
-          !page.slug.endsWith("/index") &&
-          page.frontmatter?.draft !== true,
-      )
-      .sort((a, b) => (getDate(cfg, b)?.getTime() ?? 0) - (getDate(cfg, a)?.getTime() ?? 0))
-  if (fileData.slug === "blog/index") {
-    return (
-      <section class="blog-home" aria-labelledby="blog-title">
-        <div class="blog-hero">
-          <h1 id="blog-title">Blog</h1>
-        </div>
-        <div class="blog-section-grid">
-          {Object.entries(blogSections).map(([slug, section]) => {
-            const posts = publishedPosts(section.folder)
-            return (
-              <section class="blog-overview-card" aria-labelledby={`blog-${slug}`}>
-                <div class="blog-overview-label">
-                  <span>{section.label}</span>
-                  <span>{posts.length} 篇文章</span>
-                </div>
-                <h2 id={`blog-${slug}`}>{section.title}</h2>
-                <p class="blog-overview-description">{section.description}</p>
-                <a
-                  class="blog-section-button internal"
-                  href={resolveRelative(fileData.slug!, section.slug as FullSlug)}
-                >
-                  进入 {section.title}
-                </a>
-                <div class="blog-overview-preview">
-                  <h3>近期文章</h3>
-                  {posts.length === 0 ? (
-                    <p class="blog-overview-empty">{section.empty}</p>
-                  ) : (
-                    <ul class="blog-preview-list">
-                      {posts.slice(0, 2).map((post) => {
-                        const date = getDate(cfg, post)
-                        const paragraph = post.htmlAst?.children.find(
-                          (child) => child.type === "element" && child.tagName === "p",
-                        )
-                        const excerpt =
-                          post.frontmatter?.description?.trim() ||
-                          (paragraph ? toString(paragraph) : "")
-                        return (
-                          <li>
-                            <a
-                              class="blog-preview-link internal"
-                              href={resolveRelative(fileData.slug!, post.slug!)}
-                            >
-                              <h4>{post.frontmatter?.title ?? post.slug}</h4>
-                              {excerpt && (
-                                <p>{excerpt.length > 90 ? excerpt.slice(0, 90) + "…" : excerpt}</p>
-                              )}
-                              {date && (
-                                <time datetime={date.toISOString()}>
-                                  {formatDate(date, cfg.locale)}
-                                </time>
-                              )}
-                            </a>
-                          </li>
-                        )
-                      })}
-                    </ul>
-                  )}
-                </div>
-              </section>
-            )
-          })}
-        </div>
-      </section>
-    )
-  }
   if (fileData.slug === "gallery/song/index") {
     return (
       <section class="blog-home" aria-labelledby="gallery-title">
@@ -213,8 +135,15 @@ const BlogIndex: QuartzComponent = (props: QuartzComponentProps) => {
     )
   }
 
-  const section = Object.values(blogSections).find((section) => section.slug === fileData.slug)!
-  const posts = publishedPosts(section.folder)
+  const posts = allFiles
+    .filter(
+      (page) =>
+        page.slug?.startsWith("blog/") &&
+        !page.slug.endsWith("/README") &&
+        !page.slug.endsWith("/index") &&
+        page.frontmatter?.draft !== true,
+    )
+    .sort((a, b) => (getDate(cfg, b)?.getTime() ?? 0) - (getDate(cfg, a)?.getTime() ?? 0))
 
   const tags = Array.from(
     new Set(posts.flatMap((post) => post.frontmatter?.tags ?? []).filter(Boolean)),
@@ -223,10 +152,10 @@ const BlogIndex: QuartzComponent = (props: QuartzComponentProps) => {
   return (
     <section class="blog-home" aria-labelledby="blog-title">
       <div class="blog-hero">
-        <h1 id="blog-title">{section.title}</h1>
+        <h1 id="blog-title">Blog</h1>
       </div>
 
-      <div class="blog-filter" role="group" aria-label={`${section.label}标签筛选`}>
+      <div class="blog-filter" role="group" aria-label="文章标签筛选">
         <span class="filter-label">标签筛选</span>
         <button
           type="button"
@@ -255,7 +184,7 @@ const BlogIndex: QuartzComponent = (props: QuartzComponentProps) => {
       </div>
 
       <div class="blog-grid" id="blog-posts">
-        {section.empty && posts.length === 0 && <p>{section.empty}</p>}
+        {posts.length === 0 && <p>暂无已发布文章。</p>}
         {posts.map((post) => {
           const postTags = post.frontmatter?.tags ?? []
           const date = getDate(cfg, post)
